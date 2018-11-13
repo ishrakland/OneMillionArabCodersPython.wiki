@@ -18,6 +18,8 @@ we can for example print a message 5 times 👍
 
 The for loop in Python is somewhat specific: it allows to iterate over a sequence ** ** So even Python, we know the number of code ** **** iterations which is the length of the sequence * *
 
+![For Loop](https://github.com/ishrakland/OneMillionArabCodersPython/blob/master/img/forloop.PNG)
+
 
 
 
