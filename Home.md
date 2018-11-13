@@ -21,5 +21,8 @@ The for loop in Python is somewhat specific: it allows to iterate over a sequenc
 ![For Loop](https://github.com/ishrakland/OneMillionArabCodersPython/blob/master/img/forloop.PNG)
 
 
+![While loop](https://github.com/ishrakland/OneMillionArabCodersPython/blob/master/img/whileloop.PNG)
+
+![Break](https://github.com/ishrakland/OneMillionArabCodersPython/blob/master/img/Dowhileloop.PNG)
 
 
