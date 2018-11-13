@@ -21,8 +21,14 @@ The for loop in Python is somewhat specific: it allows to iterate over a sequenc
 ![For Loop](https://github.com/ishrakland/OneMillionArabCodersPython/blob/master/img/forloop.PNG)
 
 
+## The **While **loop  in Python
+
+It is the loop that will allow us to do something as long as a **condition is not true**.
+We use the while loop when **we don't know in advance the number of times** we should repeate the code.
+Also we use it when** we don't need to do any treatement before** the condition is false.
+
 ![While loop](https://github.com/ishrakland/OneMillionArabCodersPython/blob/master/img/whileloop.PNG)
 
-![Break](https://github.com/ishrakland/OneMillionArabCodersPython/blob/master/img/Dowhileloop.PNG)
+
 
 
