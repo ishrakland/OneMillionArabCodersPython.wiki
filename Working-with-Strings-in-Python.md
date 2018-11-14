@@ -1,5 +1,9 @@
-# Find String in sentence Python
+# What's a String ?
 
-## Sentence
+## Find a letter in a string
 
-## Find with loop
+## Format a String
+
+## Find a sub String in a String 
+
+## Palindrome program
