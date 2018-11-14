@@ -8,7 +8,9 @@ To create a string just type:
 or **_string_label = 'Value'_ **wich Value is your desired string.
 
 ## Indexing 👍  Find a letter in a string
+***
 
+The indexing is the access to a single caracter in the string
 ## Slicing 👍  Find a letter in a string
 
 ## Replacement 👍  Find a letter in a string
