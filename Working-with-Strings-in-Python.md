@@ -1,6 +1,13 @@
 # What's a String ?
 
-## Find a letter in a string
+A string in python is a sequence of symbols. A symbol could be a letter or a number or a special caracter
+A string is a **sequence ** so we can applicate Loop methods like  indexing, slicing and replacement
+To create a string just type:
+
+**_string_label = "Value"_**
+or **_string_label = 'Value'_ **wich Value is your desired string.
+
+## string_label = "Value" Find a letter in a string
 
 ## Format a String
 
