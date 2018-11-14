@@ -7,7 +7,11 @@ To create a string just type:
 **_string_label = "Value"_**
 or **_string_label = 'Value'_ **wich Value is your desired string.
 
-## string_label = "Value" Find a letter in a string
+## Indexing 👍  Find a letter in a string
+
+## Slicing 👍  Find a letter in a string
+
+## Replacement 👍  Find a letter in a string
 
 ## Format a String
 
