@@ -1,7 +1,7 @@
 # What's a String ?
 
 A string in python is a sequence of symbols. A symbol could be a letter or a number or a special caracter
-A string is a **sequence ** so we can applicate Loop methods like  indexing, slicing and replacement
+A string is a **sequence ** so we could apply Loop methods like  indexing, slicing and replacement
 
 To create a string just type:
 
